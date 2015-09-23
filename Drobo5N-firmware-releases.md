@@ -69,3 +69,19 @@ nasd built 10:35:16 May 27 2015 svn 74717
 # cat "/sys/devices/dri_dnas_primary/dnas_adp_1/host0/target0:0:0/0:0:0:0/model"
 5N             1
 ```
+
+# 3.3.0 <sub><sup>[zip](http://files.drobo.com/webrelease/5N/Drobo5N_Firmware_3-3-0.zip) [notes](http://files.drobo.com/webrelease/5N/Release-Notes-firmware-5N-3.3.0.pdf)</sup></sub>
+
+```
+# uname -a
+Linux Drobo5N 3.2.27 #1 SMP Fri Sep 11 15:49:38 PDT 2015 armv7l GNU/Linux
+# esa version
+nasd built 15:30:06 Sep 11 2015 svn 76511
+# esa vxver 
+3.3.0 8.75.76511
+# timeout -t 1 telnet localhost 5000 | grep -A1 mVersion
+    <mVersion>3.3.0 [8.75.76511]</mVersion>
+    <mReleaseDate>Sep 11 2015,15:17:33</mReleaseDate>
+# cat "/sys/devices/dri_dnas_primary/dnas_adp_1/host0/target0:0:0/0:0:0:0/model"
+5N             1
+```
